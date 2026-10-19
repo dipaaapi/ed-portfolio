@@ -24,3 +24,4 @@ Content lives as inline arrays at the top of each page component (no CMS, no JSO
 3. Remote images used with `next/image` need their host allowed in `next.config.js` (`images.remotePatterns`).
 4. Use the Next 15 APIs: `<Image fill style={{ objectFit: 'cover' }} />` (not `layout`/`objectFit` props) and `<Link href className>` with no inner `<a>`.
 5. Verify with `npm run typecheck` and `npm run build`; then check the page in the browser (see the `run-portfolio` skill).
+6. Rebuild the Docker container so the change is live: `docker compose up -d --build` (see `run-portfolio`). Do this every time, without being asked.

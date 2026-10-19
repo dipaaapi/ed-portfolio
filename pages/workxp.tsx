@@ -18,6 +18,20 @@ type Experience = {
 
 const experiences: Experience[] = [
     {
+        company: 'itch.io (EdMaster28)',
+        position: 'Digital Product Creator / Game Asset Artist',
+        start: 'Oct 2026',
+        end: 'Present',
+        logo: '/itchio.svg',
+        current: true,
+        skills: ['Pixel Art', 'Sprite Animation', 'Digital Sales'],
+        responsibilities: [
+            'Design, animate and sell downloadable game art packs (characters, bosses, weapons and props) on itch.io.',
+            'Package each pack as transparent PNG frames and sprite atlases ready for any 2D engine.',
+            'Run the storefront end to end: product pages, previews, pricing and updates.',
+        ],
+    },
+    {
         company: 'Provincial Government of Camarines Sur',
         position: 'Computer Instructor / Game Developer / Web Developer',
         start: 'Sep 2022',

@@ -33,3 +33,13 @@ For visual checks, use the `playwright` MCP server (configured in `.mcp.json`) t
 
 - The repo lives in OneDrive. If files fail to read with "cloud file provider is not running", OneDrive has left them as online-only placeholders; start OneDrive, or restore from git with `git checkout-index -a -f` (safe only when `git status` is clean).
 - The nav clock renders after mount to avoid a hydration mismatch — keep time-dependent output behind the `isMounted` guard.
+
+## Always refresh Docker after changes
+
+After any code or content change (once typecheck/build pass), rebuild and restart the container so http://localhost:3000 shows the latest version:
+
+```sh
+docker compose up -d --build
+```
+
+The image is a production build with no source mount, so it never picks up edits on its own. Confirm with `docker compose ps` and a curl of the changed route. If Docker Desktop isn't running, say so instead of skipping silently.
