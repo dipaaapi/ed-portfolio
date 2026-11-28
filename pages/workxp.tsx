@@ -33,69 +33,53 @@ const experiences: Experience[] = [
     },
     {
         company: 'Provincial Government of Camarines Sur',
-        position: 'Computer Instructor / Game Developer / Web Developer',
+        position: 'Computer Instructor',
         start: 'Sep 2022',
         end: 'Present',
         logo: '/camarines_sur.png',
         current: true,
-        skills: ['Instruction', 'Game Dev', 'Web Dev'],
+        skills: ['Computer Instruction', 'Web Development', 'Administrative Support'],
         responsibilities: [
-            'Spearheaded the development of targeted web and local game applications, increasing user and student engagement.',
-            'Instructed foundational to advanced technology tracks, bridging the gap between theoretical knowledge and industry application.',
-            'Integrated modern tech stacks into government initiatives, improving process efficiency and digital footprint.',
+            'Deliver computer instruction for community schools.',
+            'Support administrative work, including paperwork and liaison tasks.',
+            'Develop and contribute to provincial web projects alongside my teaching duties.',
         ],
     },
     {
-        company: 'aipaygo inc.',
-        position: 'Front-end Developer',
+        company: 'AiPayGo Incorporated',
+        position: 'Junior Front-End Web Developer',
         start: 'Apr 2021',
         end: 'Jun 2022',
         logo: '/aipaygo_logo_square.png',
-        skills: ['React', 'Next.js', 'REST APIs'],
-        responsibilities: [
-            'Engineered responsive and dynamic user interfaces for fintech applications using React and Next.js.',
-            'Collaborated with backend engineers to consume RESTful APIs, reducing data fetch times and improving UI state management.',
-            'Orchestrated cross-browser compatibility and responsive design, ensuring a seamless experience across all device platforms.',
-        ],
+        skills: ['Front-End Development'],
+        responsibilities: [],
     },
     {
         company: 'Vertex Digital Entertainment Technologies Inc.',
-        position: 'UI/UX Designer',
+        position: 'IT / Android Developer',
         start: 'May 2020',
         end: 'Nov 2020',
         logo: '/vertex_logo_square.png',
-        skills: ['Wireframing', 'Prototyping', 'Design Systems'],
-        responsibilities: [
-            'Designed intuitive wireframes, mockups, and high-fidelity prototypes for digital entertainment platforms.',
-            'Conducted user research and translated demographic feedback into actionable design iterations, boosting user retention metrics.',
-            'Established unified design systems and UI component libraries to accelerate the development lifecycle.',
-        ],
+        skills: ['Android Development'],
+        responsibilities: [],
     },
     {
         company: 'Vanity Health and Wellness',
-        position: 'Graphic Artist | Product Designer',
+        position: 'Graphic Designer / User Interface Designer',
         start: 'Jan 2020',
         end: 'Mar 2020',
         logo: '/vanity_logo_square.png',
-        skills: ['Branding', 'Social Media', 'Packaging'],
-        responsibilities: [
-            "Produced comprehensive visual branding and marketing collateral, directly enhancing the clinic's digital branding.",
-            'Developed engaging social media graphical content, increasing online interactions and brand awareness.',
-            'Designed packaging and promotional materials to support new product launches and service expansions.',
-        ],
+        skills: ['Graphic Design', 'User Interface Design'],
+        responsibilities: [],
     },
     {
         company: 'Digima Web Solutions Inc.',
-        position: 'Quality Assurance | Web Tester',
+        position: 'Junior Quality Assurance / Junior Software Engineer',
         start: 'Jun 2018',
         end: 'Aug 2019',
         logo: '/digima_logo_square.png',
-        skills: ['Manual Testing', 'Bug Tracking', 'UI Review'],
-        responsibilities: [
-            'Executed rigorous manual testing protocols across various client web applications.',
-            'Identified, documented, and tracked software defects, collaborating tightly with the development team for prompt resolution.',
-            'Assessed UI/UX consistency and functional integrity prior to major deployment phases.',
-        ],
+        skills: ['Quality Assurance', 'Software Engineering'],
+        responsibilities: [],
     },
 ];
 
@@ -119,7 +103,7 @@ const WorkXP = () => {
                     <div className="flex flex-wrap justify-center gap-3">
                         <Button variant="glass" href="https://github.com/dipaaapi" icon={<GitHubIcon />}>View GitHub</Button>
                         <Button variant="primary" href="/PDS-ED.pdf" download icon={<DownloadIcon />}>Download PDS</Button>
-                        <Button variant="glass" disabled title="Coming soon">Resume &middot; Coming soon</Button>
+                        <Button variant="primary" href="/John-Edward-Cabrera-Nordic-Professional-CV.pdf" download icon={<DownloadIcon />}>Download CV (PDF)</Button>
                     </div>
                     <div className="flex justify-center gap-3 mt-4">
                         <IconButton tone="dark" label="LinkedIn" href="https://www.linkedin.com/in/john-edward-cabrera-956bba147/" className="hover:bg-[#0A66C2]">
@@ -148,6 +132,28 @@ const WorkXP = () => {
                         </Card>
                     </Reveal>
                 </div>
+
+                <section className="w-11/12 max-w-5xl mx-auto mt-12">
+                    <Card className="p-6 space-y-4">
+                        <Heading as="h2" size="md">Selected Web Projects</Heading>
+                        <Text>
+                            <strong>Independent development:</strong>{' '}
+                            <a className="underline" href="https://camsur.com/">camsur.com</a>,{' '}
+                            <a className="underline" href="https://news.camsur.com/">news.camsur.com</a>,{' '}
+                            <a className="underline" href="https://gamedev.camsur.com/">gamedev.camsur.com</a>, and this portfolio.
+                        </Text>
+                        <Text>
+                            <strong>Collaborative development:</strong>{' '}
+                            <a className="underline" href="https://visitcamsur.com/">visitcamsur.com</a> and{' '}
+                            <a className="underline" href="https://book.visitcamsur.com/">book.visitcamsur.com</a>.
+                        </Text>
+                        <Text><strong>Web:</strong> PHP, Laravel, Alpine.js, CSS and JavaScript.</Text>
+                        <Text><strong>Design:</strong> Figma, Adobe XD, Adobe Photoshop and Canva.</Text>
+                        <Text><strong>Game development:</strong> Unity, Godot and JavaScript Canvas.</Text>
+                        <Text>I use AI-assisted workflows for development and design.</Text>
+                        <Text>Upper-intermediate English. Open to IT roles across Europe and willing to relocate with visa sponsorship.</Text>
+                    </Card>
+                </section>
 
                 {/* TIMELINE */}
                 <section className="w-11/12 max-w-5xl mx-auto mt-16 sm:mt-20">

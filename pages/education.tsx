@@ -20,8 +20,8 @@ const Education = () => {
         {
             level: 'Vocational',
             school: 'TESDA',
-            course: 'CHS or CSS / Comp. Tech.',
-            date: 'July 16, 2012',
+            course: 'Computer Hardware Services',
+            date: '2012',
             address: '#233 Lopez Bldg. Tayuman Street Tondo, Manila',
             logo: '/education/tesda.png'
         },
